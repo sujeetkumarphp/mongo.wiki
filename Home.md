@@ -39,11 +39,10 @@ return  $query; // for displaying the content into view page </p>
                            <p>  <?php echo $post['skype'];?></p>
 
 <h2>Current Issue </h2>
-<p>aggregate with $lookup expression is working fine with the MongoDB command Prompt 
-with the command
-db.superusere.aggregate([{$lookup:{from:"users",localField:"ref",foreignField:"_id",as:"userdetail"}}])
+<p>aggregate with $lookup expression is working fine with the MongoDB command Prompt with the command</p>
+<p>db.superusere.aggregate([{$lookup:{from:"users",localField:"ref",foreignField:"_id",as:"userdetail"}}])</p>
 
-result:
+<p>result:</p>
  { "_id" : ObjectId("5727034d49b20aec0f44f566"), "name" : "sujeet", "contact" : "99456644", "ref" : 1, "userdetail" : [ { "_id" : 1, "name" : "Sarah C." } ] }
 { "_id" : ObjectId("5727036849b20aec0f44f567"), "name" : "shiva", "contact" : "99456644", "ref" : 2, "userdetail" : [ { "_id" : 2, "name" : "sujeet" } ] }
 
